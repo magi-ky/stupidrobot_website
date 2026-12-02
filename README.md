@@ -3,7 +3,6 @@
 The website for **StupidRobot Translations**: English fan translation patches for Japanese-only Nintendo 3DS games.
 
 - **Live site:** https://magi-ky.github.io/stupidrobot_website/
-- **Links page (for bios):** https://magi-ky.github.io/stupidrobot_website/#/links
 
 ## Pages
 
@@ -15,7 +14,6 @@ The website for **StupidRobot Translations**: English fan translation patches fo
 | Updates | `#/updates` | Every progress post, newest first |
 | How to install | `#/install` | Luma3DS install steps, title ID table, questions |
 | About | `#/about` | What the team does, the roles, the emote wall |
-| Links | `#/links` | Bio-link hub |
 
 ## Built with
 
@@ -49,7 +47,7 @@ Everything you'd want to change lives in **[`src/data/site.js`](src/data/site.js
 | To change… | Edit this in `site.js` |
 | --- | --- |
 | Discord invite (every Discord button) | `discordInvite` |
-| Social links (header, footer, links page) | `socials` (empty `url` = hidden) |
+| Social links (header and footer) | `socials` (empty `url` = hidden) |
 | Games, their status and progress bars | `projects` |
 | Progress posts | `updates` |
 | Roles on the About page | `roles` |
@@ -121,7 +119,7 @@ src/
   data/site.js     ← site content (projects, updates, links, roles)
   components/      ← Header, Footer, PageHeader, ProjectCard, ProgressBar,
                      UpdateCard, StatusPill, DiscordButton, Rich (bold/italic text)
-  pages/           ← Home, Projects, Project, Updates, Install, About, Links, NotFound
+  pages/           ← Home, Projects, Project, Updates, Install, About, NotFound
   assets/          ← logos, box art, emotes, role icons, stickers (from the brand kit)
   index.css        ← brand colours, fonts and all styles
 public/            ← favicon, phone icon and the social share image

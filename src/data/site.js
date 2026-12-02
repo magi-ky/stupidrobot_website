@@ -27,7 +27,7 @@ import roleTester from "../assets/roles/role_tester.png";
 // While it's empty, Discord buttons say "Invite coming soon".
 export const discordInvite = "";
 
-// Shown in the header, footer and on the Links page.
+// Shown in the header and footer.
 // Links with an empty `url` are hidden.
 export const socials = [
   {

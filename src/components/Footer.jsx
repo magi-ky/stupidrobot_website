@@ -16,7 +16,6 @@ function Footer() {
           <Link to="/updates">Updates</Link>
           <Link to="/install">How to install</Link>
           <Link to="/about">About</Link>
-          <Link to="/links">Links</Link>
           {socials
             .filter((s) => s.url)
             .map(({ name, url }) => (

@@ -8,7 +8,6 @@ import Project from "../pages/Project";
 import Updates from "../pages/Updates";
 import Install from "../pages/Install";
 import About from "../pages/About";
-import Links from "../pages/Links";
 import NotFound from "../pages/NotFound";
 import { findProject } from "../data/site";
 
@@ -21,7 +20,6 @@ const titles = {
   "/updates": `Updates · ${SITE}`,
   "/install": `How to install · ${SITE}`,
   "/about": `About · ${SITE}`,
-  "/links": `Links · ${SITE}`,
 };
 
 function titleFor(pathname) {
@@ -65,7 +63,6 @@ function App() {
           <Route path="/updates" element={<Updates />} />
           <Route path="/install" element={<Install />} />
           <Route path="/about" element={<About />} />
-          <Route path="/links" element={<Links />} />
           <Route path="*" element={<NotFound />} />
         </Routes>
       </main>

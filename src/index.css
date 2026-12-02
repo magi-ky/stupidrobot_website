@@ -1229,69 +1229,6 @@ kbd {
   transform: scale(1.25) rotate(-6deg);
 }
 
-/* ── Links page ──────────────────────────────────────────── */
-
-.links {
-  max-width: 480px;
-  margin: 0 auto;
-  padding: 48px 24px 72px;
-  text-align: center;
-}
-
-.links__logo {
-  width: 200px;
-}
-
-.links__intro {
-  margin: 4px 0 28px;
-  font-weight: 500;
-}
-
-.links__list {
-  display: grid;
-  gap: 14px;
-}
-
-.links__item {
-  display: flex;
-  align-items: center;
-  gap: 16px;
-  padding: 14px 20px;
-  border: var(--border);
-  border-radius: 16px;
-  box-shadow: 4px 4px 0 var(--ink);
-  background: var(--white);
-  color: var(--ink);
-  text-align: left;
-  text-decoration: none;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: 1.2rem;
-  transition:
-    transform 0.15s ease,
-    box-shadow 0.15s ease,
-    background 0.15s ease;
-}
-
-.links__item:hover {
-  transform: translate(-2px, -2px);
-  box-shadow: 6px 6px 0 var(--ink);
-  background: var(--yellow);
-}
-
-.links__item svg {
-  flex-shrink: 0;
-  font-size: 1.5rem;
-}
-
-.links__item small {
-  display: block;
-  font-family: var(--font-body);
-  font-size: 0.85rem;
-  font-weight: 500;
-  color: var(--ink-soft);
-}
-
 /* ── 404 ─────────────────────────────────────────────────── */
 
 .not-found {
