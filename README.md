@@ -127,7 +127,7 @@ public/            ← favicon, phone icon and the social share image
 
 ## To do
 
-- [ ] Add the Discord invite to `discordInvite`
+- [x] Add the Discord invite to `discordInvite`
 - [ ] Add a GitHub (or other) link to `socials`, or remove it
 - [ ] Fill in `download` for each game as patches release
 - [ ] Custom domain (optional)

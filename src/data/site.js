@@ -25,7 +25,7 @@ import roleTester from "../assets/roles/role_tester.png";
 // ── Links ────────────────────────────────────────────────────
 // Paste the Discord invite here (e.g. "https://discord.gg/abc123").
 // While it's empty, Discord buttons say "Invite coming soon".
-export const discordInvite = "";
+export const discordInvite = "https://discord.gg/6YBCDmNnze";
 
 // Shown in the header and footer.
 // Links with an empty `url` are hidden.
